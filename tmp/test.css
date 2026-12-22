@@ -7,7 +7,8 @@
 .qh.qh--ar .gcard .gout{letter-spacing:0; font-size:12px}
 .qh .gcard.is-out h3, .qh .gcard.is-out .gtag{opacity:.5}
 .qh .gcard.is-out .gmeta span + span{opacity:.45; text-decoration:line-through}
-.qh .giftout{margin-top:var(--sp-gap); border:1px solid var(--line); background:var(--card); border-radius:var(--radius); padding:16px 20px; display:flex; flex-direction:column; gap:6px; max-width:64ch}
+.qh .giftout{margin-top:var(--sp-gap); border:1px solid var(--line); background:var(--card); border-radius:var(--radius); padding:18px 20px; display:flex; flex-direction:column; align-items:flex-start; gap:8px; max-width:64ch}
+.qh .giftout .btn{margin-top:6px}
 .qh .giftout b{color:var(--clay); font-size:15px}
 .qh .giftout span{color:var(--ink2); font-size:14px; line-height:1.7}
 .qh .ditem.is-out .di, .qh .ditem.is-out .dn{opacity:.45}
